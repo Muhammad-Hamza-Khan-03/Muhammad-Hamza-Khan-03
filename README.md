@@ -7,7 +7,7 @@ I build LLM applications, machine learning services, and web products with Pytho
 
 ## Current work
 
-At **Metaviz AI**, I work across AI features, backend APIs, React interfaces, databases, and workflow automation. My interests connect applied Data Science with the engineering needed to make models useful in products.
+I work across AI features, backend APIs, React interfaces, databases, and workflow automation. My interests connect applied Data Science with the engineering needed to make models useful in products.
 
 ## Selected work
 
