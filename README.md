@@ -1,34 +1,24 @@
 # Muhammad Hamza Khan
 
-Full-stack AI engineer in Lahore, Pakistan. I build SaaS and full-stack apps, backend APIs, and custom AI systems that connect to the tools people already use.
+I’m a Full-Stack AI Engineer in Lahore, Pakistan. I build Python and TypeScript applications, backend APIs and AI integrations that work with existing software. My day-to-day tools include FastAPI, React, Next.js, PostgreSQL and n8n.
 
-[Portfolio](https://muhammadhamzakhan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammadhamzakhan/) · [Email](mailto:hamzakhan102003@gmail.com)
+[Portfolio](https://muhammadhamzakhan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammadhamzakhan/)
 
-## Where I can help
+## Work examples
 
-- **SaaS and full-stack apps:** connect sign-in, dashboards and billing to a backend your product can grow on.
-- **Backend and AI integrations:** build APIs that connect existing systems or bring document search and AI features into a product.
-- **Custom AI agents and workflows:** connect approved tools, automate handoffs and keep people in charge of decisions that need review.
-- **Chatbots and voice agents:** handle common enquiries, collect what the team needs and escalate when the assistant can’t help.
-- **Web3, blockchain and DeFi:** open to scoped prototypes and testnet integrations.
+- **Requests and account handoffs.** I contributed to a services marketplace that carries a request from a guest conversation into the customer’s account. [Case study](https://muhammadhamzakhan.vercel.app/projects/craftsman-services-platform/)
+- **AI usage and billing.** I helped align the allowance shown in a chat with what the billing system recorded and tested streamed replies at the usage limit. [Case study](https://muhammadhamzakhan.vercel.app/projects/real-estate-platform/)
+- **Travel recommendations.** I built an Umrah chatbot that used n8n, OpenAI and PostgreSQL to match questions to existing packages. This customer-used workflow is distinct from the separate `pilgrim-ai` codebase below.
 
-## Problems I’ve worked on
+## Public code
 
-- **Customer requests get lost at signup.** I helped a services marketplace carry job requests from a guest conversation into the customer’s account. [Case study](https://muhammadhamzakhan.vercel.app/projects/craftsman-services-platform/)
-- **Chat usage and billing disagree.** I helped connect the AI allowance shown in chat to what the billing system recorded and tested streamed replies at the limit. [Case study](https://muhammadhamzakhan.vercel.app/projects/real-estate-platform/)
-- **Customers need travel recommendations from existing package data.** I built an Umrah recommendation chatbot that connected n8n, OpenAI and PostgreSQL.
+- [Pilgrim AI](https://github.com/Muhammad-Hamza-Khan-03/pilgrim-ai) is a TypeScript travel-assistant project. Its engine separates slot collection and deterministic hotel recommendations from retrieved evidence and answer composition.
+- [NexusDrive](https://github.com/Muhammad-Hamza-Khan-03/NexusDrive) serves scikit-learn and tree-based delivery models through FastAPI, validates inputs with Pydantic and caches repeated inference with Redis. The [Airflow pipeline](https://github.com/Muhammad-Hamza-Khan-03/NexusDrive-ETL-pipeline-Airflow) is a separate project component for turning delivery and weather datasets into a PostgreSQL handoff.
+- [YouTube to Discord](https://github.com/Muhammad-Hamza-Khan-03/youtube_to_discord) uses LangGraph to turn transcripts into structured drafts. It has a dry-run mode, SQLite persistence and Prometheus instrumentation in the repository.
+- [Dashboard Dynamic](https://github.com/Muhammad-Hamza-Khan-03/dashboard_dynamic) is a Next.js and Flask prototype for dataset analysis, SQLite persistence and interactive dashboard composition. It uses the separate [InsightAI toolkit](https://github.com/LeoRigasaki/InSightAI), to which I contributed [repository configuration](https://github.com/LeoRigasaki/InSightAI/commit/394d79a599cc1cc3f6f9de8eeabf0b657d8bf901).
+- [Elegance Shawls](https://github.com/Muhammad-Hamza-Khan-03/Elegance-Shawls) is a personal Next.js and FastAPI storefront with a PostgreSQL catalogue and a WhatsApp enquiry handoff.
+- [E-commerce churn](https://github.com/Muhammad-Hamza-Khan-03/Ecommerce-Company-Customer-Churn-Prediction) is an academic team project comparing classifiers and explainability approaches such as XGBoost, Random Forest, SHAP and LIME.
 
-The marketplace examples are team projects. The case studies describe my contributions; client code and identities are private.
+I also explore voice-agent and Web3 prototypes. Those are separate from the production work above.
 
-## Code you can explore
-
-| Project | Problem it tackles | Explore |
-| --- | --- | --- |
-| **YouTube to Discord** · In development | Turn long transcripts into drafts for Discord instead of preparing each write-up by hand. | [Repository and dry-run setup](https://github.com/Muhammad-Hamza-Khan-03/youtube_to_discord) |
-| **InsightAI** · Collaborative open source | Ask a question about a dataset in plain English and get a structured analysis. | [Repository](https://github.com/LeoRigasaki/InSightAI) · [Case study](https://muhammadhamzakhan.vercel.app/projects/insightai/) |
-| **NexusDrive** · Prototype | Estimate delivery time and flag likely delays using a model served through an API. | [System overview](https://github.com/Muhammad-Hamza-Khan-03/NexusDrive-Meta) |
-| **Elegance Shawls** · Personal project | Carry a shopper’s catalogue selections into a WhatsApp enquiry. | [Repository](https://github.com/Muhammad-Hamza-Khan-03/Elegance-Shawls) · [Case study](https://muhammadhamzakhan.vercel.app/projects/elegance-shawls/) |
-
-I work mainly with Python, FastAPI, TypeScript, React, PostgreSQL and n8n.
-
-If you’re working on a similar problem, [email me](mailto:hamzakhan102003@gmail.com) with what happens today and where it gets stuck. If you’re hiring, my [portfolio](https://muhammadhamzakhan.vercel.app/) has case studies and a résumé link.
+Tell me which system you want to connect, what happens now and where it breaks. If you’re hiring, the portfolio links to my résumé and case studies.
