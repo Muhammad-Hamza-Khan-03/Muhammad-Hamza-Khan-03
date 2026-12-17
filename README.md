@@ -1,8 +1,16 @@
 # Muhammad Hamza Khan
 
-Full-stack AI engineer in Lahore, Pakistan. I build assistants that answer from your documents, workflows that pass information between tools, and AI features that fit into an existing web app.
+Full-stack AI engineer in Lahore, Pakistan. I build SaaS and full-stack apps, backend APIs, and custom AI systems that connect to the tools people already use.
 
 [Portfolio](https://muhammadhamzakhan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammadhamzakhan/) · [Email](mailto:hamzakhan102003@gmail.com)
+
+## Where I can help
+
+- **SaaS and full-stack apps:** connect sign-in, dashboards and billing to a backend your product can grow on.
+- **Backend and AI integrations:** build APIs that connect existing systems or bring document search and AI features into a product.
+- **Custom AI agents and workflows:** connect approved tools, automate handoffs and keep people in charge of decisions that need review.
+- **Chatbots and voice agents:** handle common enquiries, collect what the team needs and escalate when the assistant can’t help.
+- **Web3, blockchain and DeFi:** open to scoped prototypes and testnet integrations.
 
 ## Problems I’ve worked on
 
