@@ -23,8 +23,6 @@ I also explore voice-agent and Web3 prototypes. Those are separate from the prod
 
 ## Deployment and testing notes
 
-For deployment and reproducible development I work with Linux, Git and Docker. I use GitHub Actions for CI and Dependabot for dependency updates where configured. The travel recommendations workflow was deployed to AWS EC2. The portfolio’s sitemap was submitted through Google Search Console; submission is not an indexing guarantee.
+For deployment and reproducible development I work with Linux, Git and Docker. I use GitHub Actions for CI and Dependabot for dependency updates where configured. The travel recommendations workflow was deployed to AWS EC2.
 
-[Agent tool-call regression tests](https://gist.github.com/Muhammad-Hamza-Khan-03/d285542c363eca6dc1ac461a4caaa99b): a runnable JavaScript example checks that replies are matched by call ID when calls share a tool name and finish out of order. It uses local fixture data and does not call an API.
-
-Tell me which system you want to connect, what happens now and where it breaks. If you’re hiring, the portfolio links to my résumé and case studies.
+Lets connect and build!
